@@ -1,0 +1,72 @@
+KPI Metrics Analysis
+
+Total Orders         	       2,400	          Total transactions/orders processed
+Total Revenue        	       $649,019.80	    Overall sales generated from all orders
+Total Quantity Sold	         11,997	          Total products sold
+Average Customer Rating	     4.0	            Customers are generally satisfied
+Average Delivery Time	       2.3              Days	Fast delivery performance
+
+Which week generated the highest sales and quantity?
+Highest Revenue Week: Week 10
+Revenue: $64,915.70
+Highest Quantity Sold: Week 6
+Quantity Sold: 1,202 units
+Insight: Sales and product demand fluctuate weekly, but Weeks 6 and 10 show peak customer activity.
+
+Which purchase quantity category is most common?
+Quantity Purchased	Number of Orders
+Most Common: Customers most frequently purchase 2 items per order  - 2 Items	540 numbers of orders 
+Insight: Small and medium-sized purchases dominate customer behavior
+
+Which gender contributes the highest sales quantity?
+Gender	    Quantity Sold
+Female	    6,271
+Male	      4,673
+Unknown   	736
+Other	      317
+Highest Contribution: Female customers contribute 52% of total purchases
+Insight: Female customers are the primary target audience for this business.
+
+Which products are most popular?
+Top Selling Products by Quantity
+Product	      Total Demand
+T-Shirts	    Highest
+Jeans	Very    High
+Sneakers	    High
+Tank Tops	    High
+Bikinis	      High
+Insight: Fashion apparel products dominate sales performance.
+
+
+Which purchase channel is most preferred?
+Purchase Channel	Female	Male
+App	              18.95%	12.27%
+Website	          12.52%	9.15%
+Target.com	      9.63%	6.79%
+Partner App     	6.35%	4.61%
+Instagram	        5.03%	4.31%
+Most Preferred Platform: Mobile App
+Insight: Customers prefer shopping through mobile applications over websites or social media.
+
+How satisfied are customers?
+Customer ratings mostly fall in:
+4-star
+5-star
+Insight: The business has strong customer satisfaction and positive shopping experiences.
+
+How long does shipping take?
+Average delivery time: 2.3 days
+Most deliveries are completed within: 1–3 days
+Insight: The company has an efficient delivery system with fast shipping times.
+
+Which region shows higher sales activity?
+From the California sales map: Southern California regions show stronger sales concentration.
+Insight - Certain California regions contribute more significantly to total sales.
+
+What are the key business insights from the dashboard?
+Female customers are the dominant buyers.
+T-Shirts and Jeans are the best-selling products.
+Mobile App is the most preferred purchase channel.
+Customers usually buy 2 products per order.
+Delivery performance is fast and efficient.
+Customer satisfaction is high with average ratings of 4.0.
